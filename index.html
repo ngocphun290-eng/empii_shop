@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Tân Thủ Empii</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="logo">EMPII<span>SHOP</span></div>
+        <div class="user">
+            <span>Xin chào!</span>
+            <strong>Khách hàng</strong>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="balance">
+            <div>
+                <p>Số dư tài khoản</p>
+                <h2>0đ</h2>
+                <small>ID: 000001</small>
+            </div>
+            <button onclick="showMessage('Chức năng nạp tiền sẽ được bổ sung sau nhé!')">
+                + Nạp tiền
+            </button>
+        </section>
+
+        <section class="welcome">
+            <p>CHÀO MỪNG BẠN ĐẾN VỚI</p>
+            <h1>SHOP TÂN THỦ EMPII</h1>
+            <span>Mua sắm nhanh chóng - An toàn - Uy tín</span>
+        </section>
+
+        <section class="services">
+            <h2>Danh mục dịch vụ</h2>
+
+            <div class="service-grid">
+                <div class="service" onclick="showMessage('Đang mở Sản phẩm')">
+                    <div class="service-icon">🛍️</div>
+                    <h3>Sản phẩm</h3>
+                    <p>Các sản phẩm đang bán</p>
+                </div>
+
+                <div class="service" onclick="showMessage('Đang mở Acc Game')">
+                    <div class="service-icon">🎮</div>
+                    <h3>Acc Game</h3>
+                    <p>Tài khoản game</p>
+                </div>
+
+                <div class="service" onclick="showMessage('Đang mở Proxy VIP')">
+                    <div class="service-icon">🌐</div>
+                    <h3>Proxy VIP</h3>
+                    <p>Dịch vụ proxy</p>
+                </div>
+
+                <div class="service" onclick="showMessage('Đang mở OTP & SMS')">
+                    <div class="service-icon">📱</div>
+                    <h3>OTP & SMS</h3>
+                    <p>Dịch vụ SMS hợp pháp</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <div class="active">⌂<span>Trang chủ</span></div>
+        <div onclick="showMessage('Cửa hàng')">▣<span>Cửa hàng</span></div>
+        <div onclick="showMessage('Đơn hàng')">▤<span>Đơn hàng</span></div>
+        <div onclick="showMessage('Nạp tiền')">＋<span>Nạp tiền</span></div>
+        <div onclick="showMessage('Cá nhân')">♙<span>Cá nhân</span></div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
